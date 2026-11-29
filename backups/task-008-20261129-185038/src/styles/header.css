@@ -1,0 +1,131 @@
+﻿.site-header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  min-height: 86px;
+  padding: 18px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  z-index: 10;
+  background: rgba(20, 24, 22, 0.82);
+  backdrop-filter: blur(10px);
+}
+
+.brand {
+  color: #fff8ed;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.brand-main {
+  display: block;
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.brand-sub {
+  display: block;
+  margin-top: 4px;
+  font-size: 11px;
+  letter-spacing: 5px;
+}
+
+.navigation {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+}
+
+.navigation a {
+  color: #fff8ed;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.navigation a:hover {
+  color: #e6bd83;
+}
+
+.navigation a:focus-visible,
+.brand:focus-visible {
+  outline: 2px solid #e6bd83;
+  outline-offset: 5px;
+}
+
+@media (max-width: 767px) {
+  .site-header {
+    padding: 16px 5%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .navigation {
+    width: 100%;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 12px 20px;
+  }
+
+  .navigation a {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 360px) {
+  .navigation {
+    gap: 10px 14px;
+  }
+}
+
+/* TASK 007 NAVIGATION POLISH */
+
+.site-header {
+  flex-wrap: wrap;
+}
+
+.navigation {
+  flex-wrap: wrap;
+}
+
+.navigation a {
+  padding: 7px 0;
+}
+
+.navigation a:focus-visible,
+.brand:focus-visible {
+  outline: 2px solid #e6bd83;
+  outline-offset: 5px;
+  border-radius: 2px;
+}
+
+@media (max-width: 767px) {
+  .site-header {
+    gap: 12px;
+  }
+
+  .navigation {
+    gap: 10px 18px;
+  }
+
+  .navigation a {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 360px) {
+  .brand-main {
+    font-size: 19px;
+  }
+
+  .navigation {
+    gap: 8px 13px;
+  }
+}

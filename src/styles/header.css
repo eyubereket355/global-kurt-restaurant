@@ -84,3 +84,48 @@
     gap: 10px 14px;
   }
 }
+
+/* TASK 007 NAVIGATION POLISH */
+
+.site-header {
+  flex-wrap: wrap;
+}
+
+.navigation {
+  flex-wrap: wrap;
+}
+
+.navigation a {
+  padding: 7px 0;
+}
+
+.navigation a:focus-visible,
+.brand:focus-visible {
+  outline: 2px solid #e6bd83;
+  outline-offset: 5px;
+  border-radius: 2px;
+}
+
+@media (max-width: 767px) {
+  .site-header {
+    gap: 12px;
+  }
+
+  .navigation {
+    gap: 10px 18px;
+  }
+
+  .navigation a {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 360px) {
+  .brand-main {
+    font-size: 19px;
+  }
+
+  .navigation {
+    gap: 8px 13px;
+  }
+}
